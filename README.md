@@ -1,3 +1,5 @@
+## ASCII Animation of a Dark Red Rose
+
 A rose that blooms in your browser, made entirely out of keyboard characters. It's very dark burgundy, so turn your brightness up.
 
 Download rose.html and double-click it.
